@@ -23,4 +23,4 @@
 
 > Проект работает **только на Windows**: из платформенно-зависимого кода там лишь структура `CHAR_INFO`, создание консоли и чтение ввода.
 
-Лицензия проекта: [![MIT](assets/badge-mit.png)](https://opensource.org/license/mit)
+Лицензия проекта: [MIT](https://opensource.org/license/mit)
